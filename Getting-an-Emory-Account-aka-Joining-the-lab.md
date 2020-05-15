@@ -30,9 +30,9 @@ Fill out [this form](https://drive.google.com/file/d/1N2VZGZquv_yEsRyhAuvJpR1jaX
 We are looking forward to having you. Please don’t hesitate to reach out with any questions.
 
 Sincerely,
-
-Hari Trivedi, MD
-Judy Gichoya, MD
-Adam Prater, MD
+<br>
+Hari Trivedi, MD <br>
+Judy Gichoya, MD <br>
+Adam Prater, MD <br>
 
 Emory HITI lab
