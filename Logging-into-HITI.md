@@ -1,6 +1,6 @@
 ### **Instructions for first time logon to devbox:**
 
-1. Log on to university VPN at `vpn.emory.edu` (see section on getting VPN access)
+1. Log on to university VPN at `vpn.emory.edu` (see [Instructions on VPN access](https://github.com/Emory-HITI/onboarding/wiki/Instructions-for-VPN-access))
 2. Visit `hiti.emory.edu` and type in your username. Choose a password by typing it directly into the password field. This will become your password for future sessions
 
 Message `@hari` or `@gichoya` once this is complete and I will create symlinks to the data directories within your home directory
