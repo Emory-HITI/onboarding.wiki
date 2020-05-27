@@ -23,8 +23,7 @@ Dr. Prater: aprate2@emory.edu <br>
 Once you are done with the training, make a PDF of the certificates and send them to the address of your sponsoring faculty.
 
 
-***
-For Dr. Trivedi’s students only: Student Hire Approval
+*** Student Hire Approval
 Fill out [this form](https://drive.google.com/file/d/1N2VZGZquv_yEsRyhAuvJpR1jaXZlTg4N/view?usp=sharing). Fill your affiliation as your university, onboarding date as today’s date, and end date one year from now.
 
 We are looking forward to having you. Please don’t hesitate to reach out with any questions.
