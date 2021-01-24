@@ -1,3 +1,9 @@
+### Summary Code
+
+![](https://github.com/Emory-HITI/onboarding/blob/master/Screen%20Shot%202021-01-21%20at%2012.38.49%20PM.png)
+
+### Code
+
 `!pip install --user psycopg2`
 
 `import psycopg2`
@@ -15,3 +21,5 @@
 `df = create_pandas_table("select * from mimic_core.patients")`
 
 `df`
+
+
