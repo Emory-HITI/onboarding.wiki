@@ -4,7 +4,6 @@ In order to process your onboarding, we’ll need a few things. You can send all
 <br>
 Dr. Trivedi: hari.trivedi@emory.edu <br>
 Dr. Gichoya: judywawira@emory.edu <br>
-Dr. Prater: aprate2@emory.edu <br>
 
 ### Personal information.
 * Full name
