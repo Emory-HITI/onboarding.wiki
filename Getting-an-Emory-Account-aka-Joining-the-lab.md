@@ -6,7 +6,9 @@ Dr. Trivedi: hari.trivedi@emory.edu <br>
 Dr. Gichoya: judywawira@emory.edu <br>
 
 ### Personal information.
-* Full name
+* First Name
+* Middle Name 
+* Last Name
 * DOB
 * Phone number
 * Preferred email address. 
